@@ -1,5 +1,13 @@
 # ٍSchool Trip Seat Booking
 
+## what is our project
+
+it is project for schools that wants a smart system to handel booking seats,
+our goals;
+    make sure that no body will book without parent consent
+    mkae the booking experience so fast 
+
+
 ## How to use it:
 
 ```
